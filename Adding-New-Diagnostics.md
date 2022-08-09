@@ -9,6 +9,8 @@ The high level process consists of
 * Adding media support folios
 * Connecting toolkit modules
 
+You can follow along with a sample [test addition pull request](https://github.com/dimagi/rd-toolkit/pull/56) to see these instructions in action.
+
 ## Repository Registration
 
 The available set of diagnostics and the internal coding for their results is managed in the [DiagnosticsRepository](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/DiagnosticsRepository.kt). To add your test, you will want to update the set of [BootstrappedDiagnostics](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/BootstrappedDiagnostics.kt) by creating a Concrete Test Profile for your new test and adding the profile to the returned set of indexed tests.
