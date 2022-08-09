@@ -18,12 +18,12 @@ Registering a test will require the following details:
 * A human readable name for the test (generally from the manufacturer)
 * The set of diagnostic results which can be identified by the test
 * The amount of time that the test takes to resolve (IE: time after the sample is added until it should be read)
-** This is recorded in seconds
+  * This is recorded in seconds
 * [Optional] The "Validity" window during which the result should be read
 ** This is recorded in seconds as a timeout after which the test shouldn't be read
-** IE: If a test takes 10 minutes to resolve and is valid for 5 minutes afterwards, the validity time to record is 15 minutes. 
+  * IE: If a test takes 10 minutes to resolve and is valid for 5 minutes afterwards, the validity time to record is 15 minutes. 
 * A set of tags associated with the test, which can be used to filter its availability
-** Currently you can generally just set the tags to `"real"`
+  * Currently you can generally just set the tags to `"real"`
 * [Optional] A cropped photo of the physical test media to display to the user for confirmation
 
 ### Diagnostic Results
@@ -36,7 +36,7 @@ When selecting an RDT in the app, users will see a sample photo (when available)
 
 These photos should
 * Display only the cassette or other media for differentiating purposes
-** Photos should have no internal margins if possible, or as small as possible
+  * Photos should have no internal margins if possible, or as small as possible
 * Be in a landscape display format
 * Display the test in the orientation that the user is expected to record it
 * Ideally have a transparent background
@@ -62,13 +62,13 @@ The folios are indexed by the `Test Profile ID` that you created in the first ph
 Folio text and media are meant to be displayed in a somewhat flexible format, but it's advised that you follow some general conventions in how you paginate text and add media
 
 * Folio image files should be either square or landscape aspect ratios
-** Square files should be 600x600 pixels
-** Landscape files should be 600 pixels wide
-** Image files should have backgrounds, and include their own 5-20% buffer
+  * Square files should be 600x600 pixels
+  * Landscape files should be 600 pixels wide
+  * Image files should have backgrounds, and include their own 5-20% buffer
 * Avoiding mixing too many different orientations of images. It is better to have 3 600x350 resolution images than images with 310, 350, and 315 pixels.
 * Text should be paginated and grouped semantically. If multiple steps or concepts are included in the same page, they should be related to the same actions
 * Generally, if an image is present one or two steps at most should be present on a page.
-** Images can be repeated on multiple pages to contextualize steps
+  * Images can be repeated on multiple pages to contextualize steps
 * If an image isn't present on a page, multiple steps can be included but they should include newlines and clear step delineations
 
 It's recommended that as you add steps and update folio contents, you perform regular builds and push to a representative screen to review. It is strongly recommended that text be split up as much as possible to provide comfortable breathing room for different screen sizes, or different translations. The toolkit will resize text to some degree for flexibility, but this should be the exception and not the baseline.
