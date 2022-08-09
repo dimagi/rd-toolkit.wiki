@@ -11,7 +11,7 @@ The high level process consists of
 
 ## Repository Registration
 
-The available set of diagnostics and the internal coding for their results is managed in the [DiagnosticsRepository](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/DiagnosticsRepository.kt)/. To add your test, you will want to update the set of [BootstrappedDiagnostics](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/BootstrappedDiagnostics.kt). 
+The available set of diagnostics and the internal coding for their results is managed in the [DiagnosticsRepository](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/DiagnosticsRepository.kt). To add your test, you will want to update the set of [BootstrappedDiagnostics](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/model/diagnostics/BootstrappedDiagnostics.kt) by creating a Concrete Test Profile for your new test and adding the profile to the returned set of indexed tests.
 
 Registering a test will require the following details:
 * A unique `Test Profile ID` for this specific RDT
