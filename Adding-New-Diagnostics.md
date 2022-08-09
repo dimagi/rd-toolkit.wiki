@@ -36,7 +36,9 @@ When selecting an RDT in the app, users will see a sample photo (when available)
 
 These photos should
 * Display only the cassette or other media for differentiating purposes
+** Photos should have no internal margins if possible, or as small as possible
 * Be in a landscape display format
+* Display the test in the orientation that the user is expected to record it
 * Ideally have a transparent background
 
 To configure this, you should add your image to the android drawable resources, next to the other `sample_<rdt>` drawables, and then include the resource  id as part of the test profile. If you follow the pattern of the other samples, the resource id is the same as the name of the file without the extension, so `sample_panaceatech_pf_pv.jpg` would have the resource id `sample_panaceatech_pf_pv`.
