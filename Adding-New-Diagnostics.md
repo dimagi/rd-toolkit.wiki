@@ -65,6 +65,7 @@ Folio text and media are meant to be displayed in a somewhat flexible format, bu
 ** Square files should be 600x600 pixels
 ** Landscape files should be 600 pixels wide
 ** Image files should have backgrounds, and include their own 5-20% buffer
+* Avoiding mixing too many different orientations of images. It is better to have 3 600x350 resolution images than images with 310, 350, and 315 pixels.
 * Text should be paginated and grouped semantically. If multiple steps or concepts are included in the same page, they should be related to the same actions
 * Generally, if an image is present one or two steps at most should be present on a page.
 ** Images can be repeated on multiple pages to contextualize steps
