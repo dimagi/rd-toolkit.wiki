@@ -79,4 +79,4 @@ It's recommended that as you add steps and update folio contents, you perform re
 
 The toolkit will need to be configured with any internal components (classifiers, capture protocols, etc) that are relevant.
 
-The most common component to be registered is the `WindowCaptureComponent` which captures a cropped image of a test. To ensure this component is used for your test, you will need to add the new `Test Profile ID` to the [Component Manifest](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/component/capture/WindowCaptureComponent), providing the aspect ratio of the capture reticle. 
+The most common component to be registered is the `WindowCaptureComponent` which captures a cropped image of a test. To ensure this component is used for your test, you will need to add the new `Test Profile ID` to the [Component Manifest](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/component/capture/WindowCaptureComponent.kt), providing the aspect ratio of the capture reticle. 
