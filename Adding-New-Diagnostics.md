@@ -74,3 +74,9 @@ Folio text and media are meant to be displayed in a somewhat flexible format, bu
 It's recommended that as you add steps and update folio contents, you perform regular builds and push to a representative screen to review. It is strongly recommended that text be split up as much as possible to provide comfortable breathing room for different screen sizes, or different translations. The toolkit will resize text to some degree for flexibility, but this should be the exception and not the baseline.
 
 **Tip:** While iterating on your folio contents, you can unpackage any zipped files and replace references to `ZipStreamFolioContext` with reference to the asset folder instead. It's recommended that you re-zip the resulting folio, however, for ease of portability.
+
+## Component Registration
+
+The toolkit will need to be configured with any internal components (classifiers, capture protocols, etc) that are relevant.
+
+The most common component to be registered is the `WindowCaptureComponent` which captures a cropped image of a test. To ensure this component is used for your test, you will need to add the new `Test Profile ID` to the [Component Manifest](https://github.com/dimagi/rd-toolkit/blob/master/app/src/main/java/org/rdtoolkit/component/capture/WindowCaptureComponent), providing the aspect ratio of the capture reticle. 
