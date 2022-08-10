@@ -1,1 +1,1 @@
-[Adding a new diagnostic (beta)](AddingNewTests)
+[Adding a new diagnostic (beta)](Adding-New-Diagnostics)
